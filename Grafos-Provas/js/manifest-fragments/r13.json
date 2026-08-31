@@ -1,0 +1,27 @@
+{
+  "id": "r13",
+  "exam": "prova-1",
+  "note": "Fragmento para merge coordenado. Não editar js/manifest.js nesta onda.",
+  "scripts": [
+    "js/questions/gp-p1-22-01-q1.js",
+    "js/questions/gp-p1-22-01-q2.js",
+    "js/questions/gp-p1-22-01-q3.js",
+    "js/questions/gp-p1-22-01-q4.js",
+    "js/questions/gp-p1-22-01-q5.js",
+    "js/questions/gp-p1-22-02-q1.js",
+    "js/questions/gp-p1-22-02-q2.js",
+    "js/questions/gp-p1-22-02-q3.js",
+    "js/questions/gp-p1-22-02-q4.js",
+    "js/questions/gp-p1-22-02-q5.js",
+    "js/questions/gp-p1-23-01-q1.js",
+    "js/questions/gp-p1-23-01-q2.js",
+    "js/questions/gp-p1-23-01-q3.js",
+    "js/questions/gp-p1-23-01-q4.js",
+    "js/questions/gp-p1-23-01-q5.js",
+    "js/questions/gp-p1-23-02-q1.js",
+    "js/questions/gp-p1-23-02-q2.js",
+    "js/questions/gp-p1-23-02-q3.js",
+    "js/questions/gp-p1-23-02-q4.js",
+    "js/questions/gp-p1-23-02-q5.js"
+  ]
+}

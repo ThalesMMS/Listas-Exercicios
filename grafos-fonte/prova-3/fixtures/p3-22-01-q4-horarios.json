@@ -1,0 +1,105 @@
+{
+  "id": "gp-p3-22-01-q4",
+  "type": "conflict-graph-from-incidence",
+  "disciplinas": [
+    "Matemática",
+    "Português",
+    "Inglês",
+    "Geografia",
+    "História",
+    "Física",
+    "Química",
+    "Biologia"
+  ],
+  "alunos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "matriculas": {
+    "Matemática": [
+      1,
+      8,
+      12,
+      15
+    ],
+    "Português": [
+      1,
+      4,
+      11,
+      16
+    ],
+    "Inglês": [
+      6,
+      7,
+      10,
+      15
+    ],
+    "Geografia": [
+      4,
+      5,
+      7,
+      9
+    ],
+    "História": [
+      3,
+      10,
+      14,
+      16
+    ],
+    "Física": [
+      3,
+      5,
+      12,
+      13
+    ],
+    "Química": [
+      2,
+      8,
+      9,
+      14
+    ],
+    "Biologia": [
+      2,
+      6,
+      11,
+      13
+    ]
+  },
+  "grafo_conflito": {
+    "tipo": "não direcionado, não ponderado",
+    "vertices": "disciplinas",
+    "aresta": "compartilham pelo menos um aluno",
+    "isomorfo": "K_{4,4}",
+    "particao": {
+      "cor1": [
+        "Matemática",
+        "Geografia",
+        "História",
+        "Biologia"
+      ],
+      "cor2": [
+        "Português",
+        "Inglês",
+        "Física",
+        "Química"
+      ]
+    }
+  },
+  "chi": 2,
+  "slots_minimos": 2,
+  "checagem": "cada aluno aparece em exatamente duas disciplinas; as duas partições não compartilham aluno"
+}

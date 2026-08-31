@@ -1,0 +1,11 @@
+{
+  "section": "Emparelhamento e atribuição / Otimização",
+  "scripts": [
+    "js/guias/gr-emparelhamento.js",
+    "js/guias/gr-edmonds-blossom.js",
+    "js/guias/gr-atribuicao-hungaro.js",
+    "js/guias/gr-transporte.js",
+    "js/guias/gr-conjuntos-especiais.js",
+    "js/guias/gr-mapas-horarios.js"
+  ]
+}

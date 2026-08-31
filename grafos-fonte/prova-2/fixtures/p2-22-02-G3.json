@@ -1,0 +1,113 @@
+{
+  "id": "p2-22-02-G3",
+  "kind": "directed-capacity",
+  "source": "s",
+  "sink": "t",
+  "verified_against": [
+    "paginas/p2-22-02-1.png",
+    "figuras/p2-22-02-G3.png"
+  ],
+  "vertices": [
+    "s",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "t"
+  ],
+  "layout": {
+    "s": "col-1",
+    "a": "col-2 top",
+    "b": "col-2 mid",
+    "c": "col-2 bottom",
+    "d": "col-3 top",
+    "e": "col-3 mid",
+    "f": "col-3 bottom",
+    "t": "col-4"
+  },
+  "edges": [
+    [
+      "s",
+      "a",
+      10
+    ],
+    [
+      "s",
+      "b",
+      5
+    ],
+    [
+      "s",
+      "c",
+      15
+    ],
+    [
+      "a",
+      "b",
+      4
+    ],
+    [
+      "a",
+      "d",
+      9
+    ],
+    [
+      "a",
+      "e",
+      15
+    ],
+    [
+      "b",
+      "c",
+      4
+    ],
+    [
+      "b",
+      "e",
+      9
+    ],
+    [
+      "c",
+      "f",
+      30
+    ],
+    [
+      "d",
+      "e",
+      15
+    ],
+    [
+      "d",
+      "t",
+      10
+    ],
+    [
+      "e",
+      "f",
+      15
+    ],
+    [
+      "e",
+      "t",
+      10
+    ],
+    [
+      "f",
+      "b",
+      6
+    ],
+    [
+      "f",
+      "t",
+      10
+    ]
+  ],
+  "visual_checks": [
+    "c→f capacidade 30 (nao 3)",
+    "a→e capacidade 15 (nao 1 nem 5)",
+    "f→b retorno capacidade 6",
+    "tres arcos para t com capacidade 10 cada"
+  ]
+}

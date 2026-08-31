@@ -1,10 +1,35 @@
 # Listas de Exercícios
 
-Portal estático com listas e guias de Computação Gráfica e Compiladores.
+Portal estático com listas e guias de Computação Gráfica, Compiladores e Grafos.
 
 ## Uso no navegador
 
-Abra `index.html` diretamente no navegador ou sirva a pasta com um servidor local estático.
+Abra `index.html` diretamente no navegador (`file://`) ou sirva a pasta com um
+servidor local estático. Os cards **Guia de Grafos** e **Grafos — Provas** abrem
+as coleções de revisão para provas.
+
+Navegação nas questões: `←` / `→` / espaço / `Home`. Tema claro/escuro no botão
+flutuante. Sem `fetch`, módulos ES ou bundler nas coleções.
+
+## Testes
+
+A suíte Node não usa dependências externas. Cada arquivo em `tests/*.test.mjs`
+é um script com `assert`; o harness `_grafos-harness.mjs` / `_compilers-harness.mjs`
+não é executado sozinho.
+
+Na raiz do repositório:
+
+```bash
+node --test tests/*.test.mjs
+```
+
+Um arquivo isolado:
+
+```bash
+node tests/grafos-r8.test.mjs
+```
+
+O template tem smoke próprio em `Explainer-Template/tests/template-smoke.test.mjs`.
 
 ## Build para apps móveis
 

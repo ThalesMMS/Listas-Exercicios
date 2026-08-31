@@ -1,0 +1,26 @@
+{
+  "id": "r15",
+  "issue": 16,
+  "title": "Grafos R15 — Prova 3 (18 questões)",
+  "note": "Fragmento para integração coordenada. Não edita js/manifest.js nesta onda.",
+  "scripts": [
+    "js/questions/gp-p3-22-01-q1.js",
+    "js/questions/gp-p3-22-01-q2.js",
+    "js/questions/gp-p3-22-01-q3.js",
+    "js/questions/gp-p3-22-01-q4.js",
+    "js/questions/gp-p3-22-02-q1.js",
+    "js/questions/gp-p3-22-02-q2.js",
+    "js/questions/gp-p3-22-02-q3.js",
+    "js/questions/gp-p3-22-02-q4.js",
+    "js/questions/gp-p3-22-02-q5.js",
+    "js/questions/gp-p3-23-01-q1.js",
+    "js/questions/gp-p3-23-01-q2.js",
+    "js/questions/gp-p3-23-01-q3.js",
+    "js/questions/gp-p3-23-01-q4.js",
+    "js/questions/gp-p3-23-02-q1.js",
+    "js/questions/gp-p3-23-02-q2.js",
+    "js/questions/gp-p3-23-02-q3.js",
+    "js/questions/gp-p3-23-02-q4.js",
+    "js/questions/gp-p3-23-02-q5.js"
+  ]
+}

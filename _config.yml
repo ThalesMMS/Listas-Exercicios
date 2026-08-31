@@ -1,0 +1,13 @@
+# GitHub Pages (deploy from branch) still runs Jekyll via
+# actions/jekyll-build-pages, which ignores .nojekyll.
+# grafos-fonte uses set notation {{a,c},...} — invalid Liquid — and
+# that failed every Pages build after the notes were added.
+exclude:
+  - grafos-fonte
+  - android
+  - ios
+  - dist-ios-web
+  - node_modules
+  - .agents
+  - .claude
+  - tests

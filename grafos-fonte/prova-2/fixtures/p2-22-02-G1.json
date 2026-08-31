@@ -1,0 +1,106 @@
+{
+  "id": "p2-22-02-G1",
+  "kind": "undirected-weighted",
+  "verified_against": [
+    "paginas/p2-22-02-1.png",
+    "figuras/p2-22-02-G1.png"
+  ],
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i"
+  ],
+  "layout": {
+    "a": "far-left",
+    "b": "top, col-2",
+    "c": "bottom, col-2",
+    "d": "top, col-3",
+    "e": "mid, col-3",
+    "f": "bottom, col-3",
+    "g": "top, col-4",
+    "h": "bottom, col-4",
+    "i": "far-right"
+  },
+  "edges": [
+    [
+      "a",
+      "b",
+      4
+    ],
+    [
+      "a",
+      "c",
+      8
+    ],
+    [
+      "b",
+      "c",
+      11
+    ],
+    [
+      "b",
+      "d",
+      9
+    ],
+    [
+      "c",
+      "e",
+      7
+    ],
+    [
+      "c",
+      "f",
+      1
+    ],
+    [
+      "d",
+      "e",
+      2
+    ],
+    [
+      "d",
+      "g",
+      7
+    ],
+    [
+      "d",
+      "h",
+      4
+    ],
+    [
+      "e",
+      "f",
+      6
+    ],
+    [
+      "f",
+      "h",
+      2
+    ],
+    [
+      "g",
+      "h",
+      14
+    ],
+    [
+      "g",
+      "i",
+      9
+    ],
+    [
+      "h",
+      "i",
+      10
+    ]
+  ],
+  "visual_checks": [
+    "Aresta (d,h)=4 confirmada no recorte direito da figura extraida",
+    "Nao existe aresta (e,h): e permanece sem ligacao com h/g/i"
+  ]
+}
