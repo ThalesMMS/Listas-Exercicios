@@ -78,6 +78,8 @@ for (const root of [
   "Compiladores-Lista-B",
   "CG - Lista de exercícios 2",
   "CG - Lista de exercícios 3",
+  "Guia-de-Grafos",
+  "Grafos-Provas",
 ]) {
   const layout = read(`${root}/js/core/layout.js`);
   const css = read(`${root}/css/layout.css`);
@@ -113,3 +115,9 @@ const CG2 = byId("CG - Lista de exercícios 2");
 assertStatementIncludes(CG2.get("q01"), ["projecao geometrica", "3D", "2D"]);
 assertStatementIncludes(CG2.get("q02"), ["objeto", "COP", "plano de projecao", "projetores"]);
 assertStatementIncludes(CG2.get("q03"), ["paralela", "perspectiva", "ortografica", "obliqua"]);
+
+const GrafosProvas = byId("Grafos-Provas");
+assertStatementIncludes(GrafosProvas.get("gp-p1-22-01-q1"), ["04 arestas", "igual a 10", "maior que 100"]);
+assertStatementIncludes(GrafosProvas.get("gp-p1-22-02-q2"), ["Kosaraju"]);
+assertStatementIncludes(GrafosProvas.get("gp-p2-22-01-q1"), ["Kruskal"]);
+assertStatementIncludes(GrafosProvas.get("gp-p3-22-01-q1"), ["Kahn"]);

@@ -1,0 +1,14 @@
+{
+  "wave": "r9",
+  "collection": "Guia-de-Grafos",
+  "section": "Preliminares",
+  "comment": "// Preliminares",
+  "scripts": [
+    "js/guias/gr-conjuntos-relacoes.js",
+    "js/guias/gr-tecnicas-prova.js"
+  ],
+  "ids": [
+    "gr-conjuntos-relacoes",
+    "gr-tecnicas-prova"
+  ]
+}

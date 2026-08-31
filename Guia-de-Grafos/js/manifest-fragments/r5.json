@@ -1,0 +1,10 @@
+{
+  "id": "r5",
+  "section": "Busca",
+  "scripts": [
+    "js/guias/gr-busca-generica.js",
+    "js/guias/gr-bfs.js",
+    "js/guias/gr-dfs.js",
+    "js/guias/gr-dfs-dirigida.js"
+  ]
+}

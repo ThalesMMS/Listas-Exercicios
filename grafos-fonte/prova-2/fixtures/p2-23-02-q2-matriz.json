@@ -1,0 +1,92 @@
+{
+  "id": "p2-23-02-q2",
+  "kind": "directed-weighted-matrix",
+  "verified_against": [
+    "paginas/p2-23-02-1.png",
+    "figuras/p2-23-01-G2.png"
+  ],
+  "vertices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "row_col_headers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "D": [
+    [
+      0,
+      6,
+      5,
+      5,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      0,
+      null,
+      null,
+      -1,
+      null,
+      null
+    ],
+    [
+      null,
+      -2,
+      0,
+      null,
+      1,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      -2,
+      0,
+      null,
+      -1,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      0,
+      null,
+      3
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      3
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0
+    ]
+  ],
+  "same_as": "p2-23-01-G2"
+}

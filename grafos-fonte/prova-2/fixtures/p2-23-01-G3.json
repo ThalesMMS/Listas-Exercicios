@@ -1,0 +1,81 @@
+{
+  "id": "p2-23-01-G3",
+  "kind": "directed-capacity",
+  "source": "s",
+  "sink": "t",
+  "verified_against": [
+    "paginas/p2-22-01-3.png",
+    "figuras/p2-22-01-q3-rede.png",
+    "figuras/p2-23-01-G3.png"
+  ],
+  "vertices": [
+    "s",
+    "1",
+    "2",
+    "3",
+    "4",
+    "t"
+  ],
+  "layout": {
+    "s": "far-left",
+    "1": "top, column-2",
+    "2": "top, column-3",
+    "3": "bottom, column-2",
+    "4": "bottom, column-3",
+    "t": "far-right"
+  },
+  "edges": [
+    [
+      "s",
+      "1",
+      16
+    ],
+    [
+      "s",
+      "3",
+      13
+    ],
+    [
+      "1",
+      "2",
+      12
+    ],
+    [
+      "2",
+      "3",
+      9
+    ],
+    [
+      "2",
+      "t",
+      20
+    ],
+    [
+      "3",
+      "1",
+      4
+    ],
+    [
+      "3",
+      "4",
+      14
+    ],
+    [
+      "4",
+      "2",
+      7
+    ],
+    [
+      "4",
+      "t",
+      4
+    ]
+  ],
+  "visual_checks": [
+    "3→1 vertical para cima, capacidade 4",
+    "2→3 diagonal descendo para a esquerda, capacidade 9",
+    "4→2 vertical para cima, capacidade 7",
+    "Nao ha aresta 1→3 nem 3→2"
+  ],
+  "same_as": "p2-22-01-q3"
+}

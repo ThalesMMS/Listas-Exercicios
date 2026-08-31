@@ -1,0 +1,59 @@
+{
+  "id": "gp-p3-23-02-q2",
+  "type": "hungarian-rectangular",
+  "linhas": [
+    "Operador 1",
+    "Operador 2",
+    "Operador 3",
+    "Operador 4",
+    "Operador 5"
+  ],
+  "colunas": [
+    "Máquina 1",
+    "Máquina 2",
+    "Máquina 3"
+  ],
+  "matriz": [
+    [
+      50,
+      44,
+      35
+    ],
+    [
+      33,
+      70,
+      45
+    ],
+    [
+      48,
+      75,
+      50
+    ],
+    [
+      30,
+      35,
+      70
+    ],
+    [
+      70,
+      25,
+      30
+    ]
+  ],
+  "dummy_colunas": 2,
+  "atribuicao_otima_unica": {
+    "Operador 1": "Máquina 3",
+    "Operador 4": "Máquina 1",
+    "Operador 5": "Máquina 2"
+  },
+  "fora": [
+    "Operador 2",
+    "Operador 3"
+  ],
+  "tempos": [
+    35,
+    30,
+    25
+  ],
+  "custo_total": 90
+}

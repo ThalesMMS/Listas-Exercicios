@@ -100,12 +100,38 @@ assertHas(
   "Gerenciamento automático de memória: visão geral",
 );
 
+assertHas(
+  api,
+  { subject: "Grafos", section: "Prova 1 · 2022/1", title: "DFS a partir de a", tags: ["gr-dfs", "gr-dfs-edge-class"] },
+  "Busca em profundidade",
+);
+assertHas(
+  api,
+  { subject: "Grafos", section: "Prova 2 · 2022/1", title: "Kruskal no grafo A–G", tags: ["agm", "kruskal"] },
+  "Árvore geradora mínima",
+);
+assertHas(
+  api,
+  { subject: "Grafos", section: "Prova 3 · 2022/2", title: "Húngaro 4×4", tags: ["húngaro", "atribuição"] },
+  "Atribuição e método Húngaro",
+);
+assert.equal(
+  api.forQuestion({
+    subject: "Grafos",
+    title: "DFS lex, conectividade e Kosaraju",
+    tags: ["gr-dfs", "gr-kosaraju", "gr-scc"],
+  }).filter((g) => /Computacao-Grafica|Compiladores/.test(g.href)).length,
+  0,
+  "Grafos questions should not link to CG or Compilers guides",
+);
+
 for (const rel of [
   "CG - Lista de exercícios 2/js/manifest.js",
   "CG - Lista de exercícios 3/js/manifest.js",
   "Compiladores-Lista-A/js/manifest.js",
   "Compiladores-Lista-B/js/manifest.js",
   "Compiladores-Lista-C/js/manifest.js",
+  "Grafos-Provas/js/manifest.js",
 ]) {
   const manifest = read(rel);
   assert.ok(manifest.indexOf("../shared/related-guides.js") >= 0, `${rel} should load related guides`);
@@ -127,6 +153,7 @@ for (const rel of [
   "Compiladores-Lista-A/js/core/layout.js",
   "Compiladores-Lista-B/js/core/layout.js",
   "Compiladores-Lista-C/js/core/layout.js",
+  "Grafos-Provas/js/core/layout.js",
 ]) {
   const layout = read(rel);
   assert.ok(layout.includes("forQuestion(q)"), `${rel} should render guide links`);

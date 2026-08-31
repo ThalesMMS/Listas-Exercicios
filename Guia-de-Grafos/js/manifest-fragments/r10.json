@@ -1,0 +1,22 @@
+{
+  "id": "r10",
+  "collection": "Guia-de-Grafos",
+  "issue": 11,
+  "note": "Conectividade avançada, Euler e Hamilton. Não editar manifest.js nesta branch; o merge posterior insere os scripts nas seções do hub.",
+  "scripts": [
+    "js/guias/gr-conectividade-forte.js",
+    "js/guias/gr-kosaraju.js",
+    "js/guias/gr-separabilidade.js",
+    "js/guias/gr-biparticao.js",
+    "js/guias/gr-euler-fleury.js",
+    "js/guias/gr-hamilton.js"
+  ],
+  "sections": {
+    "js/guias/gr-conectividade-forte.js": "Caminhos e conectividade",
+    "js/guias/gr-kosaraju.js": "Caminhos e conectividade",
+    "js/guias/gr-separabilidade.js": "Caminhos e conectividade",
+    "js/guias/gr-biparticao.js": "Caminhos e conectividade",
+    "js/guias/gr-euler-fleury.js": "Percursos especiais",
+    "js/guias/gr-hamilton.js": "Percursos especiais"
+  }
+}

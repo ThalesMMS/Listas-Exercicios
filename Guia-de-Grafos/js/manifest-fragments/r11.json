@@ -1,0 +1,11 @@
+{
+  "issue": 12,
+  "wave": "r11",
+  "scripts": [
+    { "section": "Caminhos mínimos e fluxos", "path": "js/guias/gr-bellman-ford.js" },
+    { "section": "Caminhos mínimos e fluxos", "path": "js/guias/gr-floyd-warshall.js" },
+    { "section": "Caminhos mínimos e fluxos", "path": "js/guias/gr-edmonds-karp-dinic.js" },
+    { "section": "Ordenação", "path": "js/guias/gr-ordenacao-topologica.js" },
+    { "section": "Árvores", "path": "js/guias/gr-ciclos-agm.js" }
+  ]
+}

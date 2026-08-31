@@ -3,6 +3,7 @@
 
   var CG_BASE = "../Guia-de-Computacao-Grafica/question.html?q=";
   var COMP_BASE = "../Guia-de-Compiladores/question.html?q=";
+  var GRAFOS_BASE = "../Guia-de-Grafos/question.html?q=";
 
   function norm(value) {
     return String(value || "")
@@ -16,7 +17,20 @@
   }
 
   function guide(base, id, title, terms) {
-    return { href: base + encodeURIComponent(id), title: title, terms: terms.map(norm) };
+    var kind = "cg";
+    if (base === COMP_BASE) kind = "comp";
+    if (base === GRAFOS_BASE) kind = "grafos";
+    return { href: base + encodeURIComponent(id), title: title, terms: terms.map(norm), kind: kind };
+  }
+
+  function kindOf(q) {
+    var id = norm(q && q.id);
+    if (id.indexOf("gp-") === 0 || id.indexOf("gr-") === 0) return "grafos";
+    var blob = textOf(q || {});
+    if (blob.indexOf("grafos") !== -1) return "grafos";
+    if (blob.indexOf("compiladores") !== -1) return "comp";
+    if (blob.indexOf("computacao grafica") !== -1) return "cg";
+    return "";
   }
 
   var GUIDES = [
@@ -192,12 +206,121 @@
     guide(COMP_BASE, "c31-coleta-conservadora", "Coleta de lixo conservadora", [
       "coleta conservadora", "conservative collection", "c/c++", "parece ponteiro", "ponteiros ambiguos",
     ]),
+
+    guide(GRAFOS_BASE, "gr-conjuntos-relacoes", "Conjuntos, relações e G = (V, E)", [
+      "conjuntos", "relações", "funções", "cardinalidade", "quantificadores", "contrapositiva",
+    ]),
+    guide(GRAFOS_BASE, "gr-tecnicas-prova", "Técnicas de prova em grafos", [
+      "contrapositiva", "contraexemplo", "aperto de mãos", "gr-degree-parity", "paridade de graus",
+    ]),
+    guide(GRAFOS_BASE, "gr-modelagem", "Modelagem e aplicações", [
+      "modelagem", "königsberg", "konigsberg", "aplicações",
+    ]),
+    guide(GRAFOS_BASE, "gr-definicao", "Definição de grafo", [
+      "gr-simple-graph", "gr-handshaking", "gr-edge-bounds", "gr-degree-parity", "paridade de graus",
+    ]),
+    guide(GRAFOS_BASE, "gr-isomorfismo", "Isomorfismo e subgrafos", [
+      "isomorfismo", "gr-isomorphism", "gr-multigraph", "subgrafo", "invariantes",
+    ]),
+    guide(GRAFOS_BASE, "gr-representacao", "Matrizes e listas", [
+      "gr-adjacency-list", "gr-adjacency-matrix", "gr-incidence-matrix", "matriz de incidência",
+      "matriz de adjacência", "lista de adjacência",
+    ]),
+    guide(GRAFOS_BASE, "gr-passeio-conectividade", "Passeio, distância e fechos", [
+      "gr-components", "gr-diameter", "gr-eccentricity", "diâmetro", "fecho transitivo",
+      "gr-transitive-closure-fwd", "gr-transitive-closure-inv",
+    ]),
+    guide(GRAFOS_BASE, "gr-conectividade-forte", "Conectividade forte, fechos, base e antibase", [
+      "gr-scc", "gr-s-conexo", "gr-sf-conexo", "gr-f-conexo", "s-conexo", "sf-conexo", "f-conexo",
+      "fortemente conex", "gr-base", "gr-antibase", "base e antibase",
+    ]),
+    guide(GRAFOS_BASE, "gr-kosaraju", "Kosaraju: duas DFS e o grafo reverso", [
+      "kosaraju", "gr-kosaraju",
+    ]),
+    guide(GRAFOS_BASE, "gr-separabilidade", "Separabilidade, cortes e k-conectividade", [
+      "gr-separability", "gr-articulation", "gr-vertex-connectivity", "separável", "articulação",
+    ]),
+    guide(GRAFOS_BASE, "gr-biparticao", "Grafos bipartidos e teste por 2-coloração", [
+      "bipartido", "gr-bipartite", "gr-bfs-2color", "2-coloração",
+    ]),
+    guide(GRAFOS_BASE, "gr-busca-generica", "Busca genérica", [
+      "busca genérica", "gr-busca-generica",
+    ]),
+    guide(GRAFOS_BASE, "gr-bfs", "Busca em largura", [
+      "gr-bfs", "busca em largura",
+    ]),
+    guide(GRAFOS_BASE, "gr-dfs", "Busca em profundidade", [
+      "gr-dfs", "gr-dfs-edge-class", "classificação de arestas", "busca em profundidade",
+    ]),
+    guide(GRAFOS_BASE, "gr-dfs-dirigida", "DFS em grafos dirigidos", [
+      "gr-dfs-intervals", "gr-dfs-edge-class", "dfs dirigida",
+    ]),
+    guide(GRAFOS_BASE, "gr-arvores", "Árvores e geradoras", [
+      "árvore geradora", "ciclo fundamental", "floresta",
+    ]),
+    guide(GRAFOS_BASE, "gr-agm", "Árvore geradora mínima", [
+      "agm", "kruskal", "prim", "union-find",
+    ]),
+    guide(GRAFOS_BASE, "gr-ciclos-agm", "Ciclos fundamentais e atualização da AGM", [
+      "ciclos fundamentais", "ciclos-fundamentais", "caminhos-disjuntos", "caminhos disjuntos", "menger",
+    ]),
+    guide(GRAFOS_BASE, "gr-planaridade", "Planaridade e Euler", [
+      "planaridade", "faces", "desigualdade planar", "k5", "k3,3",
+    ]),
+    guide(GRAFOS_BASE, "gr-euler-fleury", "Trajetos eulerianos e método de Fleury", [
+      "gr-euler", "gr-semi-eulerian", "semi-euleriano", "semi-eurelian", "fleury",
+    ]),
+    guide(GRAFOS_BASE, "gr-hamilton", "Hamilton: Dirac, Ore, Bondy–Chvátal e DAG", [
+      "gr-hamilton", "gr-semi-hamiltonian", "gr-dirac", "gr-ore", "gr-bondy-chvatal", "gr-dag-ham-path",
+      "dirac", "bondy-chvátal", "semi-hamiltoniano",
+    ]),
+    guide(GRAFOS_BASE, "gr-caminho-minimo", "Caminhos mínimos", [
+      "caminho-minimo", "dijkstra", "relaxamento",
+    ]),
+    guide(GRAFOS_BASE, "gr-bellman-ford", "Bellman-Ford", [
+      "bellman-ford", "pesos-negativos", "peso negativo", "ciclo negativo",
+    ]),
+    guide(GRAFOS_BASE, "gr-floyd-warshall", "Floyd-Warshall", [
+      "floyd-warshall", "todos os pares",
+    ]),
+    guide(GRAFOS_BASE, "gr-fluxo-maximo", "Fluxo máximo", [
+      "fluxo", "corte-minimo", "corte mínimo", "ford-fulkerson", "rede residual",
+    ]),
+    guide(GRAFOS_BASE, "gr-edmonds-karp-dinic", "Edmonds-Karp e Dinic", [
+      "edmonds-karp", "dinic",
+    ]),
+    guide(GRAFOS_BASE, "gr-ordenacao-topologica", "Ordenação topológica", [
+      "kahn", "ordenacao-topologica", "ordenação topológica",
+    ]),
+    guide(GRAFOS_BASE, "gr-emparelhamento", "Emparelhamento e Teorema de Berge", [
+      "emparelhamento", "berge", "caminho aumentante",
+    ]),
+    guide(GRAFOS_BASE, "gr-edmonds-blossom", "Algoritmo de Edmonds (blossom)", [
+      "blossom", "lifting", "contração",
+    ]),
+    guide(GRAFOS_BASE, "gr-atribuicao-hungaro", "Atribuição e método Húngaro", [
+      "húngaro", "atribuição", "dummy",
+    ]),
+    guide(GRAFOS_BASE, "gr-transporte", "Problema de transporte", [
+      "transporte", "noroeste", "custos relativos",
+    ]),
+    guide(GRAFOS_BASE, "gr-conjuntos-especiais", "Conjuntos independentes, dominantes, coberturas e cliques", [
+      "independente", "dominante", "cobertura", "clique", "maximal", "minimal",
+    ]),
+    guide(GRAFOS_BASE, "gr-coloracao", "Coloração de vértices", [
+      "coloração", "número cromático", "welch-powell",
+    ]),
+    guide(GRAFOS_BASE, "gr-mapas-horarios", "Mapas e horários: construir o grafo", [
+      "horários", "dualidade", "quatro cores", "mapa",
+    ]),
   ];
 
   function forQuestion(q) {
     var haystack = textOf(q || {});
+    var kind = kindOf(q || {});
     var seen = {};
     return GUIDES.filter(function (g) {
+      if (kind && g.kind !== kind) return false;
       var hit = g.terms.some(function (term) {
         return term && haystack.indexOf(term) !== -1;
       });

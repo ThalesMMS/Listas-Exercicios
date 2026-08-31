@@ -19,7 +19,9 @@ const entries = [
   "TP4-Compiladores",
   "TP5-Compiladores",
   "Guia-de-Compiladores",
-  "Guia-de-Computacao-Grafica"
+  "Guia-de-Computacao-Grafica",
+  "Guia-de-Grafos",
+  "Grafos-Provas"
 ];
 
 await rm(outDir, { recursive: true, force: true });

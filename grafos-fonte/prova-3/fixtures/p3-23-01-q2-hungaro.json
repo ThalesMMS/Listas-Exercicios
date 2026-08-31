@@ -1,0 +1,110 @@
+{
+  "id": "gp-p3-23-01-q2",
+  "type": "hungarian-rectangular",
+  "linhas": [
+    "Nadador 1",
+    "Nadador 2",
+    "Nadador 3",
+    "Nadador 4",
+    "Nadador 5",
+    "Nadador 6"
+  ],
+  "colunas": [
+    "Costas",
+    "Peito",
+    "Borboleta",
+    "Livre"
+  ],
+  "matriz": [
+    [
+      65,
+      73,
+      63,
+      57
+    ],
+    [
+      67,
+      70,
+      65,
+      58
+    ],
+    [
+      68,
+      72,
+      69,
+      55
+    ],
+    [
+      67,
+      75,
+      70,
+      59
+    ],
+    [
+      71,
+      69,
+      75,
+      57
+    ],
+    [
+      69,
+      71,
+      66,
+      59
+    ]
+  ],
+  "dummy_colunas": 2,
+  "custo_otimo": 254,
+  "n_otimos": 3,
+  "otimos": [
+    {
+      "Nadador 1": "Costas",
+      "Nadador 2": "Borboleta",
+      "Nadador 3": "Livre",
+      "Nadador 5": "Peito",
+      "fora": [
+        4,
+        6
+      ],
+      "tempos": [
+        65,
+        65,
+        55,
+        69
+      ]
+    },
+    {
+      "Nadador 1": "Borboleta",
+      "Nadador 2": "Costas",
+      "Nadador 3": "Livre",
+      "Nadador 5": "Peito",
+      "fora": [
+        4,
+        6
+      ],
+      "tempos": [
+        63,
+        67,
+        55,
+        69
+      ]
+    },
+    {
+      "Nadador 1": "Borboleta",
+      "Nadador 3": "Livre",
+      "Nadador 4": "Costas",
+      "Nadador 5": "Peito",
+      "fora": [
+        2,
+        6
+      ],
+      "tempos": [
+        63,
+        55,
+        67,
+        69
+      ]
+    }
+  ],
+  "ambiguidade": "três atribuições ótimas de custo 254; qualquer uma é resposta correta"
+}

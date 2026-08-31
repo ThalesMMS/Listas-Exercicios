@@ -1,0 +1,12 @@
+{
+  "section": "Fundamentos/Representação/Caminhos e conectividade/Árvores/Planaridade",
+  "scripts": [
+    "js/guias/gr-modelagem.js",
+    "js/guias/gr-definicao.js",
+    "js/guias/gr-isomorfismo.js",
+    "js/guias/gr-representacao.js",
+    "js/guias/gr-passeio-conectividade.js",
+    "js/guias/gr-arvores.js",
+    "js/guias/gr-planaridade.js"
+  ]
+}

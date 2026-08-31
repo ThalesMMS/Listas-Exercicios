@@ -1,0 +1,73 @@
+{
+  "id": "gp-p3-22-01-q3",
+  "type": "undirected-plane",
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j"
+  ],
+  "edges": [
+    [
+      "a",
+      "g"
+    ],
+    [
+      "a",
+      "h"
+    ],
+    [
+      "a",
+      "i"
+    ],
+    [
+      "b",
+      "g"
+    ],
+    [
+      "b",
+      "h"
+    ],
+    [
+      "b",
+      "i"
+    ],
+    [
+      "b",
+      "c"
+    ],
+    [
+      "c",
+      "d"
+    ],
+    [
+      "c",
+      "f"
+    ],
+    [
+      "f",
+      "e"
+    ],
+    [
+      "f",
+      "j"
+    ]
+  ],
+  "n": 10,
+  "m": 11,
+  "planar": true,
+  "faces": 3,
+  "graus_faces": {
+    "interna_agh": 4,
+    "interna_ahi": 4,
+    "externa": 14
+  },
+  "euler": "n - m + f = 10 - 11 + 3 = 2",
+  "fonte_figura": "figuras/p3-22-01-q3-planar.png"
+}

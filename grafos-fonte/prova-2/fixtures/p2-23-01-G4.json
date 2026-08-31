@@ -1,0 +1,63 @@
+{
+  "id": "p2-23-01-G4",
+  "kind": "directed-unweighted-dag",
+  "verified_against": [
+    "paginas/p2-23-01-1.png",
+    "figuras/p2-23-01-G4.png"
+  ],
+  "vertices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "layout": {
+    "A": "top-left",
+    "B": "top-right-of-A",
+    "E": "below-A",
+    "F": "below-B",
+    "C": "right-of-F",
+    "D": "bottom"
+  },
+  "edges": [
+    [
+      "B",
+      "A"
+    ],
+    [
+      "B",
+      "E"
+    ],
+    [
+      "B",
+      "F"
+    ],
+    [
+      "A",
+      "E"
+    ],
+    [
+      "E",
+      "F"
+    ],
+    [
+      "E",
+      "D"
+    ],
+    [
+      "F",
+      "C"
+    ],
+    [
+      "C",
+      "D"
+    ]
+  ],
+  "visual_checks": [
+    "A→E vertical para baixo (A acima de E); nao e E→A",
+    "B e a unica fonte (indegree 0)",
+    "D e o unico sumidouro (outdegree 0)"
+  ]
+}

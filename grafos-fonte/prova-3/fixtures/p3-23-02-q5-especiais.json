@@ -1,0 +1,116 @@
+{
+  "id": "gp-p3-23-02-q5",
+  "type": "undirected",
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "i"
+  ],
+  "nota_rotulo": "Não há vértice h no desenho.",
+  "edges": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "a",
+      "d"
+    ],
+    [
+      "b",
+      "d"
+    ],
+    [
+      "b",
+      "e"
+    ],
+    [
+      "b",
+      "i"
+    ],
+    [
+      "c",
+      "d"
+    ],
+    [
+      "c",
+      "f"
+    ],
+    [
+      "c",
+      "g"
+    ],
+    [
+      "d",
+      "e"
+    ],
+    [
+      "d",
+      "g"
+    ],
+    [
+      "e",
+      "g"
+    ],
+    [
+      "e",
+      "i"
+    ],
+    [
+      "f",
+      "g"
+    ],
+    [
+      "f",
+      "i"
+    ],
+    [
+      "g",
+      "i"
+    ]
+  ],
+  "m": 16,
+  "exemplos_canonicos": {
+    "independente_maximal": [
+      "a",
+      "e",
+      "f"
+    ],
+    "independente_maximal_nao_maximo": [
+      "b",
+      "f"
+    ],
+    "dominante_minimal": [
+      "d",
+      "i"
+    ],
+    "cobertura_vertices_minimal": [
+      "b",
+      "c",
+      "d",
+      "g",
+      "i"
+    ],
+    "clique_maximal": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  "cardinalidades": {
+    "alpha_maximo": 3,
+    "dominacao_minima": 2,
+    "cobertura_minima": 5,
+    "omega": 3
+  },
+  "fonte_figura": "figuras/p3-23-02-q5-especiais.png"
+}

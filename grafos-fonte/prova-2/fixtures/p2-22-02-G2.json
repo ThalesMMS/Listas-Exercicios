@@ -1,0 +1,76 @@
+{
+  "id": "p2-22-02-G2",
+  "kind": "directed-weighted",
+  "verified_against": [
+    "paginas/p2-22-02-1.png",
+    "figuras/p2-22-02-G2.png"
+  ],
+  "vertices": [
+    "s",
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "source": "s",
+  "layout": {
+    "s": "far-left",
+    "a": "top-middle",
+    "b": "bottom-middle",
+    "c": "top-right",
+    "d": "bottom-right"
+  },
+  "edges": [
+    [
+      "s",
+      "a",
+      6
+    ],
+    [
+      "s",
+      "b",
+      7
+    ],
+    [
+      "a",
+      "b",
+      8
+    ],
+    [
+      "a",
+      "c",
+      5
+    ],
+    [
+      "a",
+      "d",
+      -4
+    ],
+    [
+      "b",
+      "c",
+      -3
+    ],
+    [
+      "b",
+      "d",
+      9
+    ],
+    [
+      "c",
+      "a",
+      -2
+    ],
+    [
+      "d",
+      "s",
+      2
+    ],
+    [
+      "d",
+      "c",
+      7
+    ]
+  ],
+  "notes": "Grafo classico CLRS Fig. 24.4 (Bellman-Ford), com rotulos t,y,x,z mapeados para a,b,c,d."
+}

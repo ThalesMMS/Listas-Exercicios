@@ -1,0 +1,19 @@
+{
+  "exam": "prova-2",
+  "questions": 18,
+  "fixtures": [
+    "p2-22-01-q1-agm.json",
+    "p2-22-01-q2-floyd.json",
+    "p2-22-01-q3-rede.json",
+    "p2-22-02-G1.json",
+    "p2-22-02-G2.json",
+    "p2-22-02-G3.json",
+    "p2-22-02-G4.json",
+    "p2-23-01-G1.json",
+    "p2-23-01-G2.json",
+    "p2-23-01-G3.json",
+    "p2-23-01-G4.json",
+    "p2-23-02-q1-cidades.json",
+    "p2-23-02-q2-matriz.json"
+  ]
+}

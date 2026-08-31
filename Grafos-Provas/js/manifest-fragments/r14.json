@@ -1,0 +1,27 @@
+{
+  "wave": "r14",
+  "issue": 15,
+  "collection": "Grafos-Provas",
+  "insertAfter": "js/questions/gp-r2-q7.js",
+  "comment": "Prova 2 · 18 questões. Mesclar em js/manifest.js na seção Prova 2, sem reordenar R1/R2.",
+  "scripts": [
+    "js/questions/gp-p2-22-01-q1.js",
+    "js/questions/gp-p2-22-01-q2.js",
+    "js/questions/gp-p2-22-01-q3.js",
+    "js/questions/gp-p2-22-01-q4.js",
+    "js/questions/gp-p2-22-02-q1.js",
+    "js/questions/gp-p2-22-02-q2.js",
+    "js/questions/gp-p2-22-02-q3.js",
+    "js/questions/gp-p2-22-02-q4.js",
+    "js/questions/gp-p2-22-02-q5.js",
+    "js/questions/gp-p2-23-01-q1.js",
+    "js/questions/gp-p2-23-01-q2.js",
+    "js/questions/gp-p2-23-01-q3.js",
+    "js/questions/gp-p2-23-01-q4.js",
+    "js/questions/gp-p2-23-01-q5.js",
+    "js/questions/gp-p2-23-02-q1.js",
+    "js/questions/gp-p2-23-02-q2.js",
+    "js/questions/gp-p2-23-02-q3.js",
+    "js/questions/gp-p2-23-02-q4.js"
+  ]
+}

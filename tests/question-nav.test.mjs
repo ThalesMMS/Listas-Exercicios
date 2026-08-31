@@ -53,6 +53,8 @@ const templateLikeDirs = [
   "Compiladores-Lista-C",
   "Compiladores-Lista-D",
   "Guia-de-Computacao-Grafica",
+  "Guia-de-Grafos",
+  "Grafos-Provas",
 ];
 
 const exLayoutDirs = ["Explainer-Template", ...templateLikeDirs, "Guia-de-Compiladores"];

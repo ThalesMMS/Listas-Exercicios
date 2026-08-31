@@ -1,0 +1,33 @@
+{
+  "id": "r6",
+  "issue": 7,
+  "collection": "Guia-de-Grafos",
+  "doNotEdit": "Guia-de-Grafos/js/manifest.js",
+  "note": "Fragmento para merge posterior. R6 não altera manifest.js, para não colidir com ondas paralelas.",
+  "scripts": [
+    {
+      "path": "js/guias/gr-agm.js",
+      "id": "gr-agm",
+      "section": "Árvores",
+      "afterComment": "Árvores"
+    },
+    {
+      "path": "js/guias/gr-caminho-minimo.js",
+      "id": "gr-caminho-minimo",
+      "section": "Caminhos mínimos e fluxos",
+      "afterComment": "Caminhos mínimos e fluxos"
+    },
+    {
+      "path": "js/guias/gr-fluxo-maximo.js",
+      "id": "gr-fluxo-maximo",
+      "section": "Caminhos mínimos e fluxos",
+      "afterComment": "Caminhos mínimos e fluxos"
+    },
+    {
+      "path": "js/guias/gr-coloracao.js",
+      "id": "gr-coloracao",
+      "section": "Otimização",
+      "afterComment": "Otimização"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "gp-p3-22-01-q1",
+  "type": "digraph",
+  "vertices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "arcs": [
+    [
+      "B",
+      "A"
+    ],
+    [
+      "B",
+      "E"
+    ],
+    [
+      "B",
+      "F"
+    ],
+    [
+      "A",
+      "E"
+    ],
+    [
+      "E",
+      "F"
+    ],
+    [
+      "E",
+      "D"
+    ],
+    [
+      "F",
+      "C"
+    ],
+    [
+      "C",
+      "D"
+    ]
+  ],
+  "indegree_inicial": {
+    "A": 1,
+    "B": 0,
+    "C": 1,
+    "D": 2,
+    "E": 2,
+    "F": 2
+  },
+  "fonte_figura": "figuras/p3-22-01-q1-kahn.png",
+  "notas": "Conferido contra JPEG extraído do PDF. Ordenação de Kahn única."
+}
