@@ -1,0 +1,135 @@
+/* Ajustes específicos da sessão TP2 Compiladores. */
+.sess-hero {
+  position: relative;
+}
+.sess-eyebrow {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.ex-card-desc code,
+.ex-step-body code,
+.ex-dom-surface code {
+  white-space: nowrap;
+}
+.sess-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sess-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.sess-panel {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 13px 14px;
+}
+.sess-panel h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--accent);
+}
+.sess-panel p,
+.sess-panel ul {
+  margin: 0;
+}
+.sess-panel ul {
+  padding-left: 18px;
+}
+.sess-chipline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 10px 0;
+}
+.sess-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--ink-dim);
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-family: var(--mono);
+}
+.sess-chip.ok { color: var(--green); border-color: var(--green); }
+.sess-chip.warn { color: var(--yellow); border-color: var(--yellow); }
+.sess-chip.no { color: var(--red); border-color: var(--red); }
+.sess-code-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-mute);
+  margin: 0 0 6px;
+}
+.sess-pre {
+  margin: 0;
+  white-space: pre;
+  overflow: auto;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--cyan);
+  background: var(--code-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 11px 12px;
+}
+.sess-stack-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+.sess-stack-table th,
+.sess-stack-table td {
+  border: 1px solid var(--border);
+  padding: 6px 8px;
+  text-align: left;
+}
+.sess-stack-table th {
+  background: var(--bg-soft);
+  color: var(--ink-dim);
+}
+.sess-stack-table tr.hot td {
+  background: rgba(78, 161, 255, 0.12);
+  color: var(--ink);
+}
+.sess-qa {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sess-qa-card {
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  border-radius: 12px;
+  padding: 12px;
+}
+.sess-qa-card strong {
+  color: var(--accent);
+}
+.sess-qa-card p {
+  margin: 6px 0 0;
+  color: var(--ink-dim);
+}
+.sess-mini {
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+@media (max-width: 860px) {
+  .sess-grid-2,
+  .sess-grid-3,
+  .sess-qa {
+    grid-template-columns: 1fr;
+  }
+}

@@ -13,6 +13,8 @@ const ROOTS = [
   { root: "Compiladores-Lista-B", min: 8 },
   { root: "Compiladores-Lista-C", min: 8 },
   { root: "Compiladores-Lista-D", min: 5 },
+  { root: "Compiladores-Lista-E", min: 6 },
+  { root: "Compiladores-Lista-F", min: 4 },
 ];
 const read = (p) => readFileSync(p, "utf8");
 

@@ -33,6 +33,13 @@ export function loadCompilersGuides(root = GUIDE_ROOT) {
     createElement: (t) => makeEl(t), createElementNS: (_n, t) => makeEl(t),
     head: makeEl("head"), body: makeEl("body"), documentElement: makeEl("html"),
     getElementById: () => null, querySelector: () => null, querySelectorAll: () => [], addEventListener: () => {},
+    createTextNode: (t) => {
+      const n = makeEl("#text");
+      n.nodeType = 3;
+      n.textContent = String(t);
+      n.nodeValue = String(t);
+      return n;
+    },
   };
   const window = {
     addEventListener() {}, removeEventListener() {}, dispatchEvent() { return true; },

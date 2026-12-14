@@ -109,6 +109,7 @@
 
     guide(COMP_BASE, "c01-lexica", "Análise léxica (maximal munch)", [
       "lexico", "lexica", "flex", "longest-match", "trace",
+      "cool.flex", "STR_CONST", "BOOL_CONST", "TYPEID", "OBJECTID",
     ]),
     guide(COMP_BASE, "c02-glc", "Gramáticas livres de contexto", [
       "glc", "gramatica", "gramaticas livres de contexto",

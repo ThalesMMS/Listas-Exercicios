@@ -131,6 +131,7 @@ for (const rel of [
   "Compiladores-Lista-A/js/manifest.js",
   "Compiladores-Lista-B/js/manifest.js",
   "Compiladores-Lista-C/js/manifest.js",
+  "Compiladores-Lista-D/js/manifest.js",
   "Grafos-Provas/js/manifest.js",
 ]) {
   const manifest = read(rel);
@@ -153,6 +154,7 @@ for (const rel of [
   "Compiladores-Lista-A/js/core/layout.js",
   "Compiladores-Lista-B/js/core/layout.js",
   "Compiladores-Lista-C/js/core/layout.js",
+  "Compiladores-Lista-D/js/core/layout.js",
   "Grafos-Provas/js/core/layout.js",
 ]) {
   const layout = read(rel);
