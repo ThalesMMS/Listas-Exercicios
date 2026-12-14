@@ -7,7 +7,7 @@ mesmo framework do `Explainer-Template` (JS puro, sem build, abre via `file://`)
 
 Dê dois cliques em **`index.html`** (ou abra no navegador). Não precisa de servidor.
 
-- **Hub** (`index.html`): cartões de todas as questões, agrupados pelos 5 temas do PDF.
+- **Hub** (`index.html`): cartões de todas as questões, agrupados por tema.
 - **Questão** (`question.html?q=q01` … `q15`): visual + explicação, passo a passo.
 - Navegação: **← →** (anterior/próximo), **espaço** (reproduzir/pausar), **Home** (reiniciar).
 - Botão de tema (☀/🌙) no canto: alterna claro/escuro (canvas e SVG seguem o tema).
@@ -21,8 +21,6 @@ Dê dois cliques em **`index.html`** (ou abra no navegador). Não precisa de ser
 | Malhas Poligonais | Q8 quad×tri · Q9 high poly |
 | Curvas Paramétricas | Q10 vantagens · Q11 matriz interp→Bézier · Q12 x(u), y(u) |
 | Superfícies Implícitas | Q13 vantagens · Q14 formas · Q15 Blobby×voxels |
-
-> Os enunciados originais estão em `CG - Lista de exercícios 2.pdf`.
 
 ## Estrutura
 

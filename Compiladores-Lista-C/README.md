@@ -10,7 +10,6 @@ dependências.
 
 - Hub: `index.html`
 - Questão: `question.html?q=<id>`
-- PDF original: `Compiladores-Lista-C.pdf`
 
 ## Temas
 

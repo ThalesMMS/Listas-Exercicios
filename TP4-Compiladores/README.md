@@ -20,7 +20,6 @@ Abra `index.html` no navegador. A sessão funciona via `file://`, sem build, sem
 ## Estrutura
 
 ```text
-Aplicação prática da teoria de construção de um Analisador Semântico.pdf   (PDF-fonte: enunciado/teoria do TP4)
 index.html
 section.html
 css/

@@ -10,7 +10,6 @@ dependencias.
 
 - Hub: `index.html`
 - Questao: `question.html?q=<id>`
-- PDF original: `Compiladores-Lista-A.pdf`
 
 ## Temas
 
