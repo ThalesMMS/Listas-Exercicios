@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "Portal de listas de exercícios empacotado como app móvel via Capacitor.",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build:app-web": "node scripts/build-app-web.mjs",
     "build:ios-web": "npm run build:app-web",
@@ -13,11 +16,16 @@
     "android:build": "npm run android:sync && cd android && ./gradlew assembleDebug"
   },
   "dependencies": {
-    "@capacitor/android": "^7.6.7",
-    "@capacitor/core": "^7.4.4",
-    "@capacitor/ios": "^7.4.4"
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.4.4"
+    "@capacitor/cli": "^7.6.11"
+  },
+  "overrides": {
+    "@capacitor/cli": {
+      "tar": "^8.1.8"
+    }
   }
 }

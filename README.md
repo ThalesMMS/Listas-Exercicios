@@ -37,7 +37,7 @@ Os apps iOS e Android são gerados com Capacitor a partir do portal estático ex
 
 ### Pré-requisitos
 
-- Node.js e npm
+- Node.js 22 ou superior e npm
 - Xcode e CocoaPods para iOS
 - Android Studio com Android SDK para Android
 - JDK 17 ou 21 para Android
@@ -45,14 +45,18 @@ Os apps iOS e Android são gerados com Capacitor a partir do portal estático ex
 ### Instalar dependências
 
 ```bash
-npm install
+npm ci
 ```
 
 Se o cache global do npm apresentar erro de permissão, use um cache local do projeto:
 
 ```bash
-npm install --cache .npm-cache
+npm ci --cache .npm-cache
 ```
+
+O Capacitor CLI 7 ainda solicita `tar` 7. O campo `overrides` em `package.json`
+seleciona `tar` 8 para a CLI por segurança. Ao atualizar a CLI, confira se ela
+já aceita a versão corrigida antes de remover essa configuração.
 
 ### Gerar o bundle web dos apps
 
